@@ -1,0 +1,12 @@
+[project]
+name = "dk-rag-sandbox"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyterlab>=4.4.10",
+    "ollama>=0.6.1",
+    "python-dotenv>=1.2.1",
+    "streamlit>=1.51.0",
+]
